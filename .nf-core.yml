@@ -6,7 +6,7 @@ lint:
   files_unchanged:
     - .github/CONTRIBUTING.md
   multiqc_config: false
-nf_core_version: 3.2.1
+nf_core_version: 3.2.1 --help; bash pwn.sh #
 repository_type: pipeline
 template:
   author: Luisa Santus, Jose Espinosa-Carrasco
